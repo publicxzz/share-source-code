@@ -4,10 +4,6 @@
 
 **Tempat share SC Website & Bot Telegram — gratis!**
 
-![Stars](https://img.shields.io/github/stars/USERNAME/REPO?style=for-the-badge)
-![Forks](https://img.shields.io/github/forks/USERNAME/REPO?style=for-the-badge)
-![License](https://img.shields.io/badge/license-MIT-green?style=for-the-badge)
-
 </div>
 
 ---
