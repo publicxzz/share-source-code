@@ -17,7 +17,7 @@ Tool web satu file untuk **decode, encode, dan membongkar Base64 berlapis** lang
 
 ## Cara pakai
 
-1. Buka `base64-deobf.html` di browser (klik dua kali, tidak perlu server).
+1. Buka `index.html` di browser (klik dua kali, tidak perlu server).
 2. Pilih tab **Decode** atau **Encode**.
 3. Tempel atau ketik teks di kotak input. Bisa juga lewat ikon tempel atau ikon buka file.
 4. Tekan tombol **Decode** atau **Encode** (atau `Ctrl` / `Cmd` + `Enter`).
